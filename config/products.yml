@@ -1,0 +1,34 @@
+restaurant_target: "McDonald's"
+country: "Mexico"
+currency: "MXN"
+
+products:
+  - product_id: "quarter_pounder"
+    display_name: "Cuarto de Libra"
+    category: "fast_food"
+    keywords:
+      - "Cuarto de Libra con Queso"
+      - "Cuarto De Libra Con Queso"
+      - "Cuarto de Libra"
+      - "Quarter Pounder"
+
+  - product_id: "big_mac"
+    display_name: "Big Mac"
+    category: "fast_food"
+    keywords:
+      - "Big Mac"
+      - "big mac"
+
+  - product_id: "nuggets_10"
+    display_name: "Nuggets 10 piezas"
+    category: "fast_food"
+    keywords:
+      - "McNuggets de Pollo 10 pzas"
+      - "McNuggets de Pollo 10 Piezas"
+      - "McTrio mediano McNuggets 10 pzas"
+      - "McTrio mediano Nuggets de Pollo 10 Piezas"
+      - "McTrio Mediano Nuggets de Pollo 10 Piezas"
+      - "Nuggets de Pollo 10 Piezas"
+      - "nuggets 10"
+      - "mcnuggets 10"
+      - "10 pzas"

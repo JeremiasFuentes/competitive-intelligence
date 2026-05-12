@@ -1,0 +1,18 @@
+# Comparación específica: nuggets_10
+
+## Precio promedio por plataforma
+| product_id   | product_name      | platform   |   registros |   precio_promedio |   precio_min |   precio_max |   promo_pct |   eta_promedio |   delivery_fee_promedio |   service_fee_promedio |   checkout_total_promedio |   direcciones |
+|:-------------|:------------------|:-----------|------------:|------------------:|-------------:|-------------:|------------:|---------------:|------------------------:|-----------------------:|--------------------------:|--------------:|
+| nuggets_10   | Nuggets 10 piezas | DiDi Food  |           3 |            161    |          135 |          179 |         100 |         nan    |                     nan |                    nan |                       nan |             3 |
+| nuggets_10   | Nuggets 10 piezas | Rappi      |           3 |            162.33 |          159 |          169 |         100 |          12    |                       0 |                    nan |                       nan |             3 |
+| nuggets_10   | Nuggets 10 piezas | Uber Eats  |           3 |            179    |          179 |          179 |         100 |          30.67 |                       0 |                    nan |                       nan |             3 |
+
+## Competidores vs Rappi
+| address_id   | address_label                             | zone_type   | product_id   | product_name      | platform   |   item_price | has_discount   |   eta_avg |   delivery_fee |   service_fee |   observed_total |   price_rank |   rappi_item_price |   gap_vs_rappi_abs |   gap_vs_rappi_pct |
+|:-------------|:------------------------------------------|:------------|:-------------|:------------------|:-----------|-------------:|:---------------|----------:|---------------:|--------------:|-----------------:|-------------:|-------------------:|-------------------:|-------------------:|
+| ADDR_01      | Av. Presidente Masaryk 111, Polanco, CDMX | premium     | nuggets_10   | Nuggets 10 piezas | DiDi Food  |          135 | True           |       nan |            nan |           nan |              nan |            1 |                159 |                -24 |             -15.09 |
+| ADDR_01      | Av. Presidente Masaryk 111, Polanco, CDMX | premium     | nuggets_10   | Nuggets 10 piezas | Uber Eats  |          179 | True           |        14 |              0 |           nan |              nan |            3 |                159 |                 20 |              12.58 |
+| ADDR_02      | Av. Álvaro Obregón 100, Roma Norte, CDMX  | premium     | nuggets_10   | Nuggets 10 piezas | DiDi Food  |          169 | True           |       nan |            nan |           nan |              nan |            2 |                159 |                 10 |               6.29 |
+| ADDR_02      | Av. Álvaro Obregón 100, Roma Norte, CDMX  | premium     | nuggets_10   | Nuggets 10 piezas | Uber Eats  |          179 | True           |        43 |              0 |           nan |              nan |            3 |                159 |                 20 |              12.58 |
+| ADDR_03      | Av. Tamaulipas 150, Condesa, CDMX         | premium     | nuggets_10   | Nuggets 10 piezas | DiDi Food  |          179 | True           |       nan |            nan |           nan |              nan |            2 |                169 |                 10 |               5.92 |
+| ADDR_03      | Av. Tamaulipas 150, Condesa, CDMX         | premium     | nuggets_10   | Nuggets 10 piezas | Uber Eats  |          179 | True           |        35 |              0 |           nan |              nan |            2 |                169 |                 10 |               5.92 |

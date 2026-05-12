@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/debug/*
+data/screenshots/*
+data/raw/competitive_scraping_*.csv
+!data/raw/.gitkeep
+!data/raw/sample_competitive_scraping.csv
+data/processed/*
+!data/processed/.gitkeep
+reports/charts/*
+!reports/charts/.gitkeep

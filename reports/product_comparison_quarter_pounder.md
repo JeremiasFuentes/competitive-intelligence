@@ -1,0 +1,18 @@
+# Comparación específica: quarter_pounder
+
+## Precio promedio por plataforma
+| product_id      | product_name    | platform   |   registros |   precio_promedio |   precio_min |   precio_max |   promo_pct |   eta_promedio |   delivery_fee_promedio |   service_fee_promedio |   checkout_total_promedio |   direcciones |
+|:----------------|:----------------|:-----------|------------:|------------------:|-------------:|-------------:|------------:|---------------:|------------------------:|-----------------------:|--------------------------:|--------------:|
+| quarter_pounder | Cuarto de Libra | DiDi Food  |           3 |            145    |          135 |          155 |         100 |         nan    |                     nan |                    nan |                       nan |             3 |
+| quarter_pounder | Cuarto de Libra | Rappi      |           3 |            138.33 |          135 |          145 |         100 |          12    |                       0 |                    nan |                       nan |             3 |
+| quarter_pounder | Cuarto de Libra | Uber Eats  |           3 |            155    |          155 |          155 |         100 |          30.67 |                       0 |                    nan |                       nan |             3 |
+
+## Competidores vs Rappi
+| address_id   | address_label                             | zone_type   | product_id      | product_name    | platform   |   item_price | has_discount   |   eta_avg |   delivery_fee |   service_fee |   observed_total |   price_rank |   rappi_item_price |   gap_vs_rappi_abs |   gap_vs_rappi_pct |
+|:-------------|:------------------------------------------|:------------|:----------------|:----------------|:-----------|-------------:|:---------------|----------:|---------------:|--------------:|-----------------:|-------------:|-------------------:|-------------------:|-------------------:|
+| ADDR_01      | Av. Presidente Masaryk 111, Polanco, CDMX | premium     | quarter_pounder | Cuarto de Libra | DiDi Food  |          135 | True           |       nan |            nan |           nan |              nan |            1 |                135 |                  0 |               0    |
+| ADDR_01      | Av. Presidente Masaryk 111, Polanco, CDMX | premium     | quarter_pounder | Cuarto de Libra | Uber Eats  |          155 | True           |        14 |              0 |           nan |              nan |            3 |                135 |                 20 |              14.81 |
+| ADDR_02      | Av. Álvaro Obregón 100, Roma Norte, CDMX  | premium     | quarter_pounder | Cuarto de Libra | DiDi Food  |          145 | True           |       nan |            nan |           nan |              nan |            2 |                135 |                 10 |               7.41 |
+| ADDR_02      | Av. Álvaro Obregón 100, Roma Norte, CDMX  | premium     | quarter_pounder | Cuarto de Libra | Uber Eats  |          155 | True           |        43 |              0 |           nan |              nan |            3 |                135 |                 20 |              14.81 |
+| ADDR_03      | Av. Tamaulipas 150, Condesa, CDMX         | premium     | quarter_pounder | Cuarto de Libra | DiDi Food  |          155 | True           |       nan |            nan |           nan |              nan |            2 |                145 |                 10 |               6.9  |
+| ADDR_03      | Av. Tamaulipas 150, Condesa, CDMX         | premium     | quarter_pounder | Cuarto de Libra | Uber Eats  |          155 | True           |        35 |              0 |           nan |              nan |            2 |                145 |                 10 |               6.9  |

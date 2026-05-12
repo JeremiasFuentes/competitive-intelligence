@@ -1,0 +1,18 @@
+# Comparación específica: big_mac
+
+## Precio promedio por plataforma
+| product_id   | product_name   | platform   |   registros |   precio_promedio |   precio_min |   precio_max |   promo_pct |   eta_promedio |   delivery_fee_promedio |   service_fee_promedio |   checkout_total_promedio |   direcciones |
+|:-------------|:---------------|:-----------|------------:|------------------:|-------------:|-------------:|------------:|---------------:|------------------------:|-----------------------:|--------------------------:|--------------:|
+| big_mac      | Big Mac        | DiDi Food  |           3 |            135    |          125 |          145 |         100 |         nan    |                     nan |                    nan |                       nan |             3 |
+| big_mac      | Big Mac        | Rappi      |           3 |            128.33 |          125 |          135 |         100 |          12    |                       0 |                    nan |                       nan |             3 |
+| big_mac      | Big Mac        | Uber Eats  |           3 |            145    |          145 |          145 |         100 |          30.67 |                       0 |                    nan |                       nan |             3 |
+
+## Competidores vs Rappi
+| address_id   | address_label                             | zone_type   | product_id   | product_name   | platform   |   item_price | has_discount   |   eta_avg |   delivery_fee |   service_fee |   observed_total |   price_rank |   rappi_item_price |   gap_vs_rappi_abs |   gap_vs_rappi_pct |
+|:-------------|:------------------------------------------|:------------|:-------------|:---------------|:-----------|-------------:|:---------------|----------:|---------------:|--------------:|-----------------:|-------------:|-------------------:|-------------------:|-------------------:|
+| ADDR_01      | Av. Presidente Masaryk 111, Polanco, CDMX | premium     | big_mac      | Big Mac        | DiDi Food  |          125 | True           |       nan |            nan |           nan |              nan |            1 |                125 |                  0 |               0    |
+| ADDR_01      | Av. Presidente Masaryk 111, Polanco, CDMX | premium     | big_mac      | Big Mac        | Uber Eats  |          145 | True           |        14 |              0 |           nan |              nan |            3 |                125 |                 20 |              16    |
+| ADDR_02      | Av. Álvaro Obregón 100, Roma Norte, CDMX  | premium     | big_mac      | Big Mac        | DiDi Food  |          135 | True           |       nan |            nan |           nan |              nan |            2 |                125 |                 10 |               8    |
+| ADDR_02      | Av. Álvaro Obregón 100, Roma Norte, CDMX  | premium     | big_mac      | Big Mac        | Uber Eats  |          145 | True           |        43 |              0 |           nan |              nan |            3 |                125 |                 20 |              16    |
+| ADDR_03      | Av. Tamaulipas 150, Condesa, CDMX         | premium     | big_mac      | Big Mac        | DiDi Food  |          145 | True           |       nan |            nan |           nan |              nan |            2 |                135 |                 10 |               7.41 |
+| ADDR_03      | Av. Tamaulipas 150, Condesa, CDMX         | premium     | big_mac      | Big Mac        | Uber Eats  |          145 | True           |        35 |              0 |           nan |              nan |            2 |                135 |                 10 |               7.41 |
